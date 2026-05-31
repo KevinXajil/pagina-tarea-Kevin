@@ -1,0 +1,72 @@
+
+body{
+    background:url("../imagenes/a.avif");
+    background-position:center ;
+    background-attachment:fixed ;
+}
+
+a{
+    font-size: 30px;
+    text-decoration: none;
+    margin: 20px;
+    background: #93b467;
+    padding: 15px;
+    display:inline-block;
+    color: #000000;
+    box-shadow: 8px 8px 8px #0da79a;
+}
+
+a:hover{
+    box-shadow:4px 4px 4px #488fe0 ;
+ background: #4e9de7;
+ color:#000
+}
+a:active{
+    box-shadow: none;
+    background: rgb(0, 162, 255);
+    color: #000;
+}
+
+
+
+
+
+
+div{
+    width:50%;
+    background:rgb(91, 175, 224);
+    margin:25px;
+    padding: 5px;
+    border:5px solid #000;
+}
+
+h1{
+    color: #16415F;
+    font-size: 45px ;
+    font-family: "Arial";
+
+}
+h2{
+    color: 2EADC7;
+    font-size: 35px;
+      font-family: "Arial";
+}
+h3{
+    color: 2EADC7;
+    font-size: 35px;
+      font-family: "Arial";
+}
+p{
+    color: #3C1F84;
+    font-size: 20px;
+      font-family: "Arial";
+}
+img{
+width: 350px;
+height: 250px;
+margin: 20px;
+border-radius: 50px; 
+border: 10px ridge #161a18;
+}
+
+
